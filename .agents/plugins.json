@@ -1,0 +1,12 @@
+{
+  "inherits": [
+    {
+      "path": "/data/p/gcb-agents/.agents/plugins.json"
+    }
+  ],
+  "entries": [
+    {
+      "path": ".agents/plugins"
+    }
+  ]
+}

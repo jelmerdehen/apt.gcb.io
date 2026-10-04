@@ -1,0 +1,12 @@
+{
+  "inherits": [
+    {
+      "path": "/data/p/gcb-agents/.agents/skills.json"
+    }
+  ],
+  "entries": [
+    {
+      "path": ".agents/skills"
+    }
+  ]
+}
