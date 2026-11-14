@@ -1,6 +1,6 @@
-# AGENTS.md
-
 Shared rules: /data/p/gcb-agents/README.md
+
+# AGENTS.md
 
 Static APT repository (Sileo/Zebra/apt) for rootless iOS packages (`iphoneos-arm64`, `/var/jb`),
 currently `io.gcb.substrate-logger`. Not a gcb app: no `gcb.toml`, no build, no process.
