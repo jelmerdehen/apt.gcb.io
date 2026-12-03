@@ -1,3 +1,49 @@
+Package: io.gcb.debugserver
+Name: GCB Debugserver
+Version: 2.1.0
+Architecture: iphoneos-arm64
+Maintainer: GCB Platform Operations <ops@gcb.io>
+Author: GCB Platform Team
+Section: Development
+Priority: optional
+Depends: ldid, coreutils, firmware (>= 15.0)
+Homepage: https://doc.gcb.io/ios
+Description: debugserver built from LLVM source for app and plugin decryption
+ Holds debugserver compiled by GCB from the open LLDB sources (llvm-project,
+ commit in /var/jb/opt/gcb/llvm.commit) and signs it on the device with a
+ minimal debugging entitlement set. No Apple binary, no third-party binary and
+ no daemon. gcb-debugserver starts one session on a socket its caller passes
+ in; no network port is opened.
+Filename: debs/io.gcb.debugserver_2.1.0_iphoneos-arm64.deb
+Size: 207752
+MD5sum: a26e1986c1dc3fc17ea0cffc2c5d06c8
+SHA1: 2285d5a95a44d1ed97a6030593abe7d464b7e198
+SHA256: 02ce30ce4f33b7de9f86bde9017f66b82d72de5319826889fa65db77a80e7c20
+
+Package: io.gcb.dumpdecrypt
+Name: GCB Decrypt
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: GCB Platform Operations <ops@gcb.io>
+Author: GCB Platform Team
+Section: Development
+Priority: optional
+Depends: io.gcb.debugserver (>= 2.1.0), ldid, uikittools, firmware (>= 16.0)
+Homepage: https://doc.gcb.io/ios/operations#gcb-decrypt
+Icon: https://apt.gcb.io/icons/io.gcb.dumpdecrypt.png
+Description: Write decrypted IPAs of installed apps, on the device
+ GCB Decrypt lists installed apps and writes an IPA of the one you choose to
+ /var/mobile/Documents/GCBDecrypt, with a receipt beside it. Each
+ FairPlay-encrypted binary is started stopped at its first instruction under
+ io.gcb.debugserver, its plaintext is read through GCB's own debugger client,
+ and the process is killed; no target code runs. Every binary that stays
+ encrypted is listed with the reason. The IPA must be re-signed to install.
+Filename: debs/io.gcb.dumpdecrypt_1.1.2_iphoneos-arm64.deb
+Size: 9152780
+MD5sum: 9801ddc19df971e3bc2e23ba990de3f6
+SHA1: c374368fae788013b8d5c8f07bcdc6b1187cabaf
+SHA256: c33a31d779a51e9ee9f85b406cbd60555bb2c23441b69cb1eea50cb92bd24b39
+
 Package: io.gcb.substrate-logger
 Name: Substrate Logger
 Version: 1.0.0

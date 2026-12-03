@@ -7,6 +7,11 @@
       "url": "https://logging.gcb.io",
       "title": "GCB Substrate Telemetry",
       "package": "io.gcb.substrate-logger"
+    },
+    {
+      "url": "https://apt.gcb.io/icons/io.gcb.dumpdecrypt.png",
+      "title": "GCB Decrypt",
+      "package": "io.gcb.dumpdecrypt"
     }
   ]
 }
