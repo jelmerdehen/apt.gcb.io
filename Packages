@@ -140,6 +140,35 @@ MD5sum: ad389c11020edc78703c0e2268a6c6a7
 SHA1: 7ade9fda60fde90d8f172a6c7ddca74cd9a4e353
 SHA256: f3ba6a893cdb0cca2472bad1aec1ca8e2a46545f438eaf3afe1da600b0265fea
 
+Package: io.gcb.dumpdecrypt
+Name: GCB Decrypt
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: GCB Platform Operations <ops@gcb.io>
+Author: GCB Platform Team
+Section: Development
+Priority: optional
+Depends: ldid, uikittools, coreutils, firmware (>= 16.0)
+Replaces: io.gcb.debugserver
+Conflicts: io.gcb.debugserver
+Provides: io.gcb.debugserver (= 2.1.0)
+Homepage: https://doc.gcb.io/ios/operations#gcb-decrypt
+Icon: https://apt.gcb.io/icons/io.gcb.dumpdecrypt.png
+Description: Write decrypted IPAs of installed apps, on the device
+ GCB Decrypt lists installed apps and writes an IPA of the one you choose to
+ /var/mobile/Documents/GCBDecrypt, with a receipt beside it. Each
+ FairPlay-encrypted binary is started stopped at its first instruction under
+ the included debugserver, its plaintext is read through GCB's own debugger
+ client, and the process is killed; no target code runs. Every binary that
+ stays encrypted is listed with the reason. debugserver is built by GCB from
+ LLVM source (commit in /var/jb/opt/gcb/llvm.commit, Apache 2.0 with LLVM
+ exceptions) and signed on the device. Replaces io.gcb.debugserver.
+Filename: debs/io.gcb.dumpdecrypt_1.3.0_iphoneos-arm64.deb
+Size: 9402644
+MD5sum: 3f0e8d5913b484adcfc1cf6b94a9aac9
+SHA1: 0fffb2f5b6ed0b5955422e115480b46df8faf210
+SHA256: dc0a9e8038b93ccf09ae5777277e45bbd17669d8b02155718e55564d918b05f0
+
 Package: io.gcb.substrate-logger
 Name: Substrate Logger
 Version: 1.0.0

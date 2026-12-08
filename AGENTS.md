@@ -3,7 +3,7 @@ Shared rules: /data/p/gcb-agents/README.md
 # AGENTS.md
 
 Static APT repository (Sileo/Zebra/apt) for rootless iOS packages (`iphoneos-arm64`, `/var/jb`),
-currently `io.gcb.substrate-logger`, `io.gcb.dumpdecrypt` (GCB Decrypt) and `io.gcb.debugserver`. Not a gcb app: no `gcb.toml`, no build, no process.
+currently `io.gcb.substrate-logger` and `io.gcb.dumpdecrypt` (GCB Decrypt; since 1.3.0 it includes and replaces `io.gcb.debugserver`, whose old versions stay in `debs/`). Not a gcb app: no `gcb.toml`, no build, no process.
 
 ## Release a package
 
