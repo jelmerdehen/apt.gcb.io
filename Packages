@@ -169,6 +169,40 @@ MD5sum: 3f0e8d5913b484adcfc1cf6b94a9aac9
 SHA1: 0fffb2f5b6ed0b5955422e115480b46df8faf210
 SHA256: dc0a9e8038b93ccf09ae5777277e45bbd17669d8b02155718e55564d918b05f0
 
+Package: io.gcb.dumpdecrypt
+Name: GCB Decrypt
+Version: 1.4.0
+Architecture: iphoneos-arm64
+Maintainer: GCB Platform Operations <ops@gcb.io>
+Author: GCB Platform Team
+Section: Development
+Priority: optional
+Depends: ldid, uikittools, coreutils, firmware (>= 16.0)
+Replaces: io.gcb.debugserver
+Conflicts: io.gcb.debugserver
+Provides: io.gcb.debugserver (= 2.1.0)
+Homepage: https://doc.gcb.io/ios/operations#gcb-decrypt
+Icon: https://apt.gcb.io/icons/io.gcb.dumpdecrypt.png
+Description: Write decrypted IPAs of installed apps, on the device
+ GCB Decrypt lists installed apps and writes an IPA of the one you choose to
+ /var/mobile/Documents/GCBDecrypt, with a receipt beside it. Each
+ FairPlay-encrypted binary is started stopped at its first instruction under
+ the included debugserver, its plaintext is read through GCB's own debugger
+ client, and the process is killed; no target code runs. Every binary that
+ stays encrypted is listed with the reason. debugserver is built by GCB from
+ LLVM source (commit in /var/jb/opt/gcb/llvm.commit, Apache 2.0 with LLVM
+ exceptions) and signed on the device. Replaces io.gcb.debugserver.
+ .
+ Optional: the Account tab enrolls the device in ios.gcb.io, so its apps can
+ be debugged from the workbench and its dumps handed to their owner's account.
+ Until a person enrolls the device and turns that on, no agent runs and
+ nothing on the device contacts a network.
+Filename: debs/io.gcb.dumpdecrypt_1.4.0_iphoneos-arm64.deb
+Size: 12372184
+MD5sum: 031f397069a12e19a853c2a32cb1bdb2
+SHA1: 95779bb43f9ed9c5250de720b46bc9828916d952
+SHA256: 1cd65bfc114dcce2c88a55b1ee37363f93a173b839de5df9d1a2ffea27e8b55f
+
 Package: io.gcb.substrate-logger
 Name: Substrate Logger
 Version: 1.0.0
